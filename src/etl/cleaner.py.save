@@ -1,0 +1,75 @@
+import pandas as pd
+from loader import load_all_datasets
+
+
+def clean_companies(df):
+
+    df = df.drop_duplicates()
+
+    return df
+
+
+def clean_profitandloss(df):
+
+    df = df.drop_duplicates(
+        subset=["company_id", "year"]
+    )
+
+    return df
+
+
+def clean_balancesheet(df):
+
+    df = df.drop_duplicates(
+        subset=["company_id", "year"]
+    )
+
+    return df
+
+
+def clean_cashflow(df):
+
+    df = df.drop_duplicates(
+        subset=["company_id", "year"]
+    )
+
+    return df
+
+
+if __name__ == "__main__":
+
+    data = load_all_datasets()
+
+    processed_path = "data/processed"
+
+    data["companies"] = clean_companies(
+        data["companies"]
+    )
+
+    data["profitandloss"] = clean_profitandloss(
+        data["profitandloss"]
+    )
+
+    data["balancesheet"] = clean_balancesheet(
+        data["balancesheet"]
+    )
+
+    data["cashflow"] = clean_cashflow(
+        data["cashflow"]
+    )
+
+    for name, df in data.items():
+
+        output_file = (
+            f"{processed_path}/{name}.csv"
+        )
+
+        df.to_csv(
+            output_file,
+            index=False
+        )
+
+        print(
+            f"Saved {name} -> {output_file}"
+        )
+

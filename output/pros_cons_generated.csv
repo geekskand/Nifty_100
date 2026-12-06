@@ -1,0 +1,619 @@
+company_id,type,rule_id,text,confidence_pct
+ABB,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",90
+ABB,PRO,P04,Profit after tax has delivered strong long-term growth.,63
+ABB,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+ABB,PRO,P08,Earnings per share have shown strong long-term growth.,73
+ABB,PRO,P09,Company is generating positive free cash flow.,100
+ABB,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+ABB,CON,C00,Further improvement in financial performance is possible.,60
+ADANIENSOL,PRO,P03,Revenue has grown consistently over the last five years.,66
+ADANIENSOL,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",79
+ADANIENSOL,PRO,P09,Company is generating positive free cash flow.,100
+ADANIENSOL,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+ADANIENSOL,CON,C01,High debt-to-equity ratio increases financial risk.,62
+ADANIENSOL,CON,C04,Return on Capital Employed is below the desired level.,62
+ADANIENSOL,CON,C08,Operating margin has declined consistently over the last three years.,88
+ADANIENSOL,CON,C11,Borrowings have increased consistently over the last three years.,87
+ADANIENT,PRO,P03,Revenue has grown consistently over the last five years.,68
+ADANIENT,PRO,P04,Profit after tax has delivered strong long-term growth.,100
+ADANIENT,PRO,P08,Earnings per share have shown strong long-term growth.,94
+ADANIENT,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+ADANIENT,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+ADANIENT,CON,C09,Revenue has declined compared to the previous year.,84
+ADANIENT,CON,C11,Borrowings have increased consistently over the last three years.,87
+ADANIGREEN,PRO,P03,Revenue has grown consistently over the last five years.,100
+ADANIGREEN,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+ADANIGREEN,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+ADANIGREEN,CON,C01,High debt-to-equity ratio increases financial risk.,69
+ADANIGREEN,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+ADANIGREEN,CON,C11,Borrowings have increased consistently over the last three years.,87
+ADANIPORTS,PRO,P03,Revenue has grown consistently over the last five years.,69
+ADANIPORTS,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+ADANIPORTS,PRO,P09,Company is generating positive free cash flow.,100
+ADANIPORTS,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+ADANIPORTS,CON,C00,Further improvement in financial performance is possible.,60
+ADANIPOWER,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",100
+ADANIPOWER,PRO,P03,Revenue has grown consistently over the last five years.,62
+ADANIPOWER,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",82
+ADANIPOWER,PRO,P09,Company is generating positive free cash flow.,100
+ADANIPOWER,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+ADANIPOWER,CON,C00,Further improvement in financial performance is possible.,60
+AMBUJACEM,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",97
+AMBUJACEM,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+AMBUJACEM,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+AMBUJACEM,CON,C08,Operating margin has declined consistently over the last three years.,88
+AMBUJACEM,CON,C11,Borrowings have increased consistently over the last three years.,87
+APOLLOHOSP,PRO,P04,Profit after tax has delivered strong long-term growth.,92
+APOLLOHOSP,PRO,P08,Earnings per share have shown strong long-term growth.,90
+APOLLOHOSP,PRO,P09,Company is generating positive free cash flow.,100
+APOLLOHOSP,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+APOLLOHOSP,CON,C11,Borrowings have increased consistently over the last three years.,87
+ASIANPAINT,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",83
+ASIANPAINT,PRO,P04,Profit after tax has delivered strong long-term growth.,61
+ASIANPAINT,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+ASIANPAINT,PRO,P08,Earnings per share have shown strong long-term growth.,72
+ASIANPAINT,PRO,P09,Company is generating positive free cash flow.,100
+ASIANPAINT,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+ASIANPAINT,CON,C11,Borrowings have increased consistently over the last three years.,87
+ATGL,PRO,P00,Company maintains a stable financial profile.,60
+ATGL,CON,C00,Further improvement in financial performance is possible.,60
+AXISBANK,PRO,P04,Profit after tax has delivered strong long-term growth.,99
+AXISBANK,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",79
+AXISBANK,PRO,P07,Company offers an attractive dividend yield.,61
+AXISBANK,PRO,P08,Earnings per share have shown strong long-term growth.,100
+AXISBANK,CON,C01,High debt-to-equity ratio increases financial risk.,72
+AXISBANK,CON,C04,Return on Capital Employed is below the desired level.,66
+AXISBANK,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+AXISBANK,CON,C11,Borrowings have increased consistently over the last three years.,87
+BAJAJ-AUTO,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",73
+BAJAJ-AUTO,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+BAJAJ-AUTO,PRO,P09,Company is generating positive free cash flow.,100
+BAJAJ-AUTO,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+BAJAJ-AUTO,CON,C11,Borrowings have increased consistently over the last three years.,87
+BAJAJFINSV,PRO,P03,Revenue has grown consistently over the last five years.,72
+BAJAJFINSV,PRO,P04,Profit after tax has delivered strong long-term growth.,68
+BAJAJFINSV,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",84
+BAJAJFINSV,PRO,P08,Earnings per share have shown strong long-term growth.,71
+BAJAJFINSV,CON,C01,High debt-to-equity ratio increases financial risk.,66
+BAJAJFINSV,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+BAJAJFINSV,CON,C11,Borrowings have increased consistently over the last three years.,87
+BAJAJHLDNG,PRO,P02,"Company is virtually debt free, reducing financial risk.",95
+BAJAJHLDNG,PRO,P03,Revenue has grown consistently over the last five years.,93
+BAJAJHLDNG,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+BAJAJHLDNG,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+BAJAJHLDNG,PRO,P08,Earnings per share have shown strong long-term growth.,68
+BAJAJHLDNG,PRO,P09,Company is generating positive free cash flow.,100
+BAJAJHLDNG,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+BAJAJHLDNG,PRO,P12,"Assets are increasing while borrowings are declining, indicating improving financial strength.",92
+BAJAJHLDNG,CON,C00,Further improvement in financial performance is possible.,60
+BAJFINANCE,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",64
+BAJFINANCE,PRO,P03,Revenue has grown consistently over the last five years.,79
+BAJFINANCE,PRO,P04,Profit after tax has delivered strong long-term growth.,79
+BAJFINANCE,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",69
+BAJFINANCE,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+BAJFINANCE,PRO,P08,Earnings per share have shown strong long-term growth.,85
+BAJFINANCE,CON,C01,High debt-to-equity ratio increases financial risk.,64
+BAJFINANCE,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+BAJFINANCE,CON,C11,Borrowings have increased consistently over the last three years.,87
+BANKBARODA,PRO,P03,Revenue has grown consistently over the last five years.,65
+BANKBARODA,PRO,P04,Profit after tax has delivered strong long-term growth.,100
+BANKBARODA,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",85
+BANKBARODA,PRO,P08,Earnings per share have shown strong long-term growth.,100
+BANKBARODA,CON,C01,High debt-to-equity ratio increases financial risk.,80
+BANKBARODA,CON,C04,Return on Capital Employed is below the desired level.,67
+BANKBARODA,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+BANKBARODA,CON,C11,Borrowings have increased consistently over the last three years.,87
+BEL,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",73
+BEL,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+BEL,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+BEL,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+BEL,CON,C11,Borrowings have increased consistently over the last three years.,87
+BHARTIARTL,PRO,P04,Profit after tax has delivered strong long-term growth.,97
+BHARTIARTL,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+BHARTIARTL,PRO,P08,Earnings per share have shown strong long-term growth.,100
+BHARTIARTL,PRO,P09,Company is generating positive free cash flow.,100
+BHARTIARTL,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+BHARTIARTL,CON,C01,High debt-to-equity ratio increases financial risk.,61
+BHEL,PRO,P00,Company maintains a stable financial profile.,60
+BHEL,CON,C02,Revenue growth has remained weak over the last five years.,79
+BHEL,CON,C03,Profit growth has been weak during the last five years.,100
+BHEL,CON,C04,Return on Capital Employed is below the desired level.,73
+BHEL,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+BHEL,CON,C11,Borrowings have increased consistently over the last three years.,87
+BOSCHLTD,PRO,P02,"Company is virtually debt free, reducing financial risk.",95
+BOSCHLTD,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+BOSCHLTD,PRO,P09,Company is generating positive free cash flow.,100
+BOSCHLTD,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+BOSCHLTD,PRO,P12,"Assets are increasing while borrowings are declining, indicating improving financial strength.",92
+BOSCHLTD,CON,C00,Further improvement in financial performance is possible.,60
+BPCL,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",100
+BPCL,PRO,P04,Profit after tax has delivered strong long-term growth.,72
+BPCL,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",63
+BPCL,PRO,P08,Earnings per share have shown strong long-term growth.,86
+BPCL,PRO,P09,Company is generating positive free cash flow.,100
+BPCL,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+BPCL,CON,C09,Revenue has declined compared to the previous year.,84
+BRITANNIA,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",100
+BRITANNIA,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",81
+BRITANNIA,PRO,P07,Company offers an attractive dividend yield.,62
+BRITANNIA,PRO,P09,Company is generating positive free cash flow.,100
+BRITANNIA,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+BRITANNIA,CON,C00,Further improvement in financial performance is possible.,60
+CANBK,PRO,P03,Revenue has grown consistently over the last five years.,66
+CANBK,PRO,P04,Profit after tax has delivered strong long-term growth.,100
+CANBK,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",94
+CANBK,PRO,P08,Earnings per share have shown strong long-term growth.,100
+CANBK,PRO,P09,Company is generating positive free cash flow.,100
+CANBK,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+CANBK,CON,C01,High debt-to-equity ratio increases financial risk.,86
+CANBK,CON,C04,Return on Capital Employed is below the desired level.,67
+CANBK,CON,C11,Borrowings have increased consistently over the last three years.,87
+CHOLAFIN,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",60
+CHOLAFIN,PRO,P03,Revenue has grown consistently over the last five years.,74
+CHOLAFIN,PRO,P04,Profit after tax has delivered strong long-term growth.,67
+CHOLAFIN,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",66
+CHOLAFIN,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",82
+CHOLAFIN,PRO,P08,Earnings per share have shown strong long-term growth.,75
+CHOLAFIN,CON,C01,High debt-to-equity ratio increases financial risk.,70
+CHOLAFIN,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+CHOLAFIN,CON,C11,Borrowings have increased consistently over the last three years.,87
+CIPLA,PRO,P04,Profit after tax has delivered strong long-term growth.,65
+CIPLA,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+CIPLA,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+CIPLA,PRO,P08,Earnings per share have shown strong long-term growth.,74
+CIPLA,PRO,P09,Company is generating positive free cash flow.,100
+CIPLA,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+CIPLA,PRO,P12,"Assets are increasing while borrowings are declining, indicating improving financial strength.",92
+CIPLA,CON,C00,Further improvement in financial performance is possible.,60
+COALINDIA,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",100
+COALINDIA,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+COALINDIA,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",62
+COALINDIA,PRO,P08,Earnings per share have shown strong long-term growth.,64
+COALINDIA,PRO,P09,Company is generating positive free cash flow.,100
+COALINDIA,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+COALINDIA,CON,C11,Borrowings have increased consistently over the last three years.,87
+DABUR,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",86
+DABUR,PRO,P09,Company is generating positive free cash flow.,100
+DABUR,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+DABUR,CON,C03,Profit growth has been weak during the last five years.,61
+DABUR,CON,C11,Borrowings have increased consistently over the last three years.,87
+DIVISLAB,PRO,P02,"Company is virtually debt free, reducing financial risk.",95
+DIVISLAB,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",66
+DIVISLAB,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+DIVISLAB,PRO,P09,Company is generating positive free cash flow.,100
+DIVISLAB,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+DIVISLAB,CON,C03,Profit growth has been weak during the last five years.,63
+DIVISLAB,CON,C08,Operating margin has declined consistently over the last three years.,88
+DIVISLAB,CON,C10,Earnings per share have declined continuously for three years.,90
+DLF,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",76
+DLF,PRO,P09,Company is generating positive free cash flow.,100
+DLF,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+DLF,CON,C02,Revenue growth has remained weak over the last five years.,80
+DLF,CON,C04,Return on Capital Employed is below the desired level.,69
+DMART,PRO,P03,Revenue has grown consistently over the last five years.,71
+DMART,PRO,P04,Profit after tax has delivered strong long-term growth.,66
+DMART,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+DMART,PRO,P07,Company offers an attractive dividend yield.,61
+DMART,PRO,P08,Earnings per share have shown strong long-term growth.,75
+DMART,PRO,P09,Company is generating positive free cash flow.,100
+DMART,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+DMART,CON,C00,Further improvement in financial performance is possible.,60
+DRREDDY,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",63
+DRREDDY,PRO,P04,Profit after tax has delivered strong long-term growth.,67
+DRREDDY,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",67
+DRREDDY,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+DRREDDY,PRO,P08,Earnings per share have shown strong long-term growth.,78
+DRREDDY,PRO,P09,Company is generating positive free cash flow.,100
+DRREDDY,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+DRREDDY,CON,C11,Borrowings have increased consistently over the last three years.,87
+EICHERMOT,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",68
+EICHERMOT,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",62
+EICHERMOT,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+EICHERMOT,PRO,P09,Company is generating positive free cash flow.,100
+EICHERMOT,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+EICHERMOT,CON,C00,Further improvement in financial performance is possible.,60
+GAIL,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",87
+GAIL,PRO,P07,Company offers an attractive dividend yield.,61
+GAIL,PRO,P09,Company is generating positive free cash flow.,100
+GAIL,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+GAIL,CON,C09,Revenue has declined compared to the previous year.,84
+GODREJCP,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+GODREJCP,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+GODREJCP,CON,C07,Company reported a net loss in the latest financial year.,95
+GODREJCP,CON,C11,Borrowings have increased consistently over the last three years.,87
+GRASIM,PRO,P04,Profit after tax has delivered strong long-term growth.,79
+GRASIM,PRO,P08,Earnings per share have shown strong long-term growth.,85
+GRASIM,CON,C04,Return on Capital Employed is below the desired level.,61
+GRASIM,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+GRASIM,CON,C10,Earnings per share have declined continuously for three years.,90
+GRASIM,CON,C11,Borrowings have increased consistently over the last three years.,87
+HAL,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",78
+HAL,PRO,P04,Profit after tax has delivered strong long-term growth.,73
+HAL,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",74
+HAL,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+HAL,PRO,P08,Earnings per share have shown strong long-term growth.,83
+HAL,PRO,P09,Company is generating positive free cash flow.,100
+HAL,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+HAL,CON,C11,Borrowings have increased consistently over the last three years.,87
+HAVELLS,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",91
+HAVELLS,PRO,P09,Company is generating positive free cash flow.,100
+HAVELLS,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+HAVELLS,CON,C11,Borrowings have increased consistently over the last three years.,87
+HCLTECH,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",67
+HCLTECH,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+HCLTECH,PRO,P09,Company is generating positive free cash flow.,100
+HCLTECH,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+HCLTECH,CON,C09,Revenue has declined compared to the previous year.,84
+HCLTECH,CON,C11,Borrowings have increased consistently over the last three years.,87
+HDFCBANK,PRO,P03,Revenue has grown consistently over the last five years.,74
+HDFCBANK,PRO,P04,Profit after tax has delivered strong long-term growth.,68
+HDFCBANK,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+HDFCBANK,PRO,P08,Earnings per share have shown strong long-term growth.,61
+HDFCBANK,PRO,P09,Company is generating positive free cash flow.,100
+HDFCBANK,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+HDFCBANK,CON,C01,High debt-to-equity ratio increases financial risk.,70
+HDFCBANK,CON,C04,Return on Capital Employed is below the desired level.,65
+HDFCBANK,CON,C05,Low interest coverage indicates difficulty in servicing debt.,60
+HDFCBANK,CON,C11,Borrowings have increased consistently over the last three years.,87
+HDFCLIFE,PRO,P03,Revenue has grown consistently over the last five years.,72
+HDFCLIFE,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+HDFCLIFE,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+HDFCLIFE,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+HDFCLIFE,CON,C03,Profit growth has been weak during the last five years.,62
+HDFCLIFE,CON,C04,Return on Capital Employed is below the desired level.,67
+HDFCLIFE,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+HEROMOTOCO,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",64
+HEROMOTOCO,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+HEROMOTOCO,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+HEROMOTOCO,PRO,P09,Company is generating positive free cash flow.,100
+HEROMOTOCO,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+HEROMOTOCO,CON,C02,Revenue growth has remained weak over the last five years.,66
+HEROMOTOCO,CON,C03,Profit growth has been weak during the last five years.,67
+HINDALCO,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+HINDALCO,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+HINDALCO,PRO,P09,Company is generating positive free cash flow.,100
+HINDALCO,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+HINDALCO,CON,C09,Revenue has declined compared to the previous year.,84
+HINDUNILVR,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",60
+HINDUNILVR,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+HINDUNILVR,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+HINDUNILVR,PRO,P07,Company offers an attractive dividend yield.,63
+HINDUNILVR,PRO,P09,Company is generating positive free cash flow.,100
+HINDUNILVR,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+HINDUNILVR,CON,C11,Borrowings have increased consistently over the last three years.,87
+ICICIBANK,PRO,P03,Revenue has grown consistently over the last five years.,64
+ICICIBANK,PRO,P04,Profit after tax has delivered strong long-term growth.,100
+ICICIBANK,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+ICICIBANK,PRO,P08,Earnings per share have shown strong long-term growth.,100
+ICICIBANK,PRO,P09,Company is generating positive free cash flow.,100
+ICICIBANK,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+ICICIBANK,CON,C01,High debt-to-equity ratio increases financial risk.,69
+ICICIBANK,CON,C04,Return on Capital Employed is below the desired level.,65
+ICICIBANK,CON,C05,Low interest coverage indicates difficulty in servicing debt.,60
+ICICIBANK,CON,C11,Borrowings have increased consistently over the last three years.,87
+ICICIGI,PRO,P02,"Company is virtually debt free, reducing financial risk.",95
+ICICIGI,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+ICICIGI,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+ICICIGI,PRO,P09,Company is generating positive free cash flow.,100
+ICICIGI,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+ICICIGI,CON,C00,Further improvement in financial performance is possible.,60
+ICICIPRULI,PRO,P03,Revenue has grown consistently over the last five years.,64
+ICICIPRULI,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+ICICIPRULI,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+ICICIPRULI,PRO,P09,Company is generating positive free cash flow.,100
+ICICIPRULI,CON,C03,Profit growth has been weak during the last five years.,81
+ICICIPRULI,CON,C04,Return on Capital Employed is below the desired level.,62
+INDIGO,PRO,P03,Revenue has grown consistently over the last five years.,69
+INDIGO,PRO,P04,Profit after tax has delivered strong long-term growth.,100
+INDIGO,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+INDIGO,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",85
+INDIGO,PRO,P08,Earnings per share have shown strong long-term growth.,100
+INDIGO,PRO,P09,Company is generating positive free cash flow.,100
+INDIGO,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+INDIGO,CON,C11,Borrowings have increased consistently over the last three years.,87
+INDUSINDBK,PRO,P03,Revenue has grown consistently over the last five years.,61
+INDUSINDBK,PRO,P04,Profit after tax has delivered strong long-term growth.,64
+INDUSINDBK,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",87
+INDUSINDBK,PRO,P08,Earnings per share have shown strong long-term growth.,62
+INDUSINDBK,CON,C01,High debt-to-equity ratio increases financial risk.,70
+INDUSINDBK,CON,C04,Return on Capital Employed is below the desired level.,64
+INDUSINDBK,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+INDUSINDBK,CON,C11,Borrowings have increased consistently over the last three years.,87
+INFY,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",84
+INFY,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+INFY,PRO,P09,Company is generating positive free cash flow.,100
+INFY,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+INFY,CON,C11,Borrowings have increased consistently over the last three years.,87
+IOC,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",71
+IOC,PRO,P04,Profit after tax has delivered strong long-term growth.,60
+IOC,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",61
+IOC,PRO,P08,Earnings per share have shown strong long-term growth.,70
+IOC,PRO,P09,Company is generating positive free cash flow.,100
+IOC,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+IOC,CON,C09,Revenue has declined compared to the previous year.,84
+IRCTC,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",100
+IRCTC,PRO,P03,Revenue has grown consistently over the last five years.,66
+IRCTC,PRO,P04,Profit after tax has delivered strong long-term growth.,78
+IRCTC,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",79
+IRCTC,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+IRCTC,PRO,P08,Earnings per share have shown strong long-term growth.,87
+IRCTC,PRO,P09,Company is generating positive free cash flow.,100
+IRCTC,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+IRCTC,PRO,P12,"Assets are increasing while borrowings are declining, indicating improving financial strength.",92
+IRCTC,CON,C08,Operating margin has declined consistently over the last three years.,88
+IRFC,PRO,P03,Revenue has grown consistently over the last five years.,68
+IRFC,PRO,P04,Profit after tax has delivered strong long-term growth.,66
+IRFC,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+IRFC,PRO,P08,Earnings per share have shown strong long-term growth.,70
+IRFC,PRO,P09,Company is generating positive free cash flow.,100
+IRFC,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+IRFC,CON,C01,High debt-to-equity ratio increases financial risk.,73
+IRFC,CON,C04,Return on Capital Employed is below the desired level.,69
+IRFC,CON,C05,Low interest coverage indicates difficulty in servicing debt.,60
+ITC,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",79
+ITC,PRO,P02,"Company is virtually debt free, reducing financial risk.",95
+ITC,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",84
+ITC,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+ITC,PRO,P09,Company is generating positive free cash flow.,100
+ITC,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+ITC,CON,C09,Revenue has declined compared to the previous year.,84
+JINDALSTEL,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+JINDALSTEL,CON,C02,Revenue growth has remained weak over the last five years.,67
+JINDALSTEL,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+JINDALSTEL,CON,C09,Revenue has declined compared to the previous year.,84
+JINDALSTEL,CON,C11,Borrowings have increased consistently over the last three years.,87
+JIOFIN,PRO,P02,"Company is virtually debt free, reducing financial risk.",95
+JIOFIN,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+JIOFIN,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+JIOFIN,PRO,P09,Company is generating positive free cash flow.,100
+JIOFIN,CON,C04,Return on Capital Employed is below the desired level.,76
+JSWENERGY,PRO,P04,Profit after tax has delivered strong long-term growth.,61
+JSWENERGY,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+JSWENERGY,PRO,P08,Earnings per share have shown strong long-term growth.,70
+JSWENERGY,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+JSWENERGY,CON,C02,Revenue growth has remained weak over the last five years.,61
+JSWENERGY,CON,C04,Return on Capital Employed is below the desired level.,63
+JSWENERGY,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+JSWSTEEL,PRO,P03,Revenue has grown consistently over the last five years.,61
+JSWSTEEL,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+JSWSTEEL,CON,C03,Profit growth has been weak during the last five years.,63
+JSWSTEEL,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+JSWSTEEL,CON,C11,Borrowings have increased consistently over the last three years.,87
+KOTAKBANK,PRO,P04,Profit after tax has delivered strong long-term growth.,61
+KOTAKBANK,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+KOTAKBANK,PRO,P08,Earnings per share have shown strong long-term growth.,69
+KOTAKBANK,PRO,P09,Company is generating positive free cash flow.,100
+KOTAKBANK,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+KOTAKBANK,CON,C01,High debt-to-equity ratio increases financial risk.,64
+KOTAKBANK,CON,C04,Return on Capital Employed is below the desired level.,64
+KOTAKBANK,CON,C05,Low interest coverage indicates difficulty in servicing debt.,61
+KOTAKBANK,CON,C11,Borrowings have increased consistently over the last three years.,87
+LICI,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",100
+LICI,PRO,P02,"Company is virtually debt free, reducing financial risk.",95
+LICI,PRO,P04,Profit after tax has delivered strong long-term growth.,100
+LICI,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+LICI,PRO,P07,Company offers an attractive dividend yield.,62
+LICI,PRO,P09,Company is generating positive free cash flow.,100
+LICI,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+LICI,CON,C00,Further improvement in financial performance is possible.,60
+LODHA,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",62
+LODHA,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+LODHA,CON,C02,Revenue growth has remained weak over the last five years.,76
+LODHA,CON,C03,Profit growth has been weak during the last five years.,72
+LODHA,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+LT,PRO,P09,Company is generating positive free cash flow.,100
+LT,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+LT,CON,C08,Operating margin has declined consistently over the last three years.,88
+LT,CON,C11,Borrowings have increased consistently over the last three years.,87
+LTIM,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",72
+LTIM,PRO,P03,Revenue has grown consistently over the last five years.,91
+LTIM,PRO,P04,Profit after tax has delivered strong long-term growth.,70
+LTIM,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+LTIM,PRO,P09,Company is generating positive free cash flow.,100
+LTIM,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+LTIM,CON,C11,Borrowings have increased consistently over the last three years.,87
+M&M,PRO,P08,Earnings per share have shown strong long-term growth.,62
+M&M,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+M&M,CON,C11,Borrowings have increased consistently over the last three years.,87
+MARUTI,PRO,P02,"Company is virtually debt free, reducing financial risk.",95
+MARUTI,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+MARUTI,PRO,P09,Company is generating positive free cash flow.,100
+MARUTI,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+MARUTI,CON,C00,Further improvement in financial performance is possible.,60
+MOTHERSON,PRO,P09,Company is generating positive free cash flow.,100
+MOTHERSON,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+MOTHERSON,CON,C11,Borrowings have increased consistently over the last three years.,87
+NAUKRI,PRO,P03,Revenue has grown consistently over the last five years.,64
+NAUKRI,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",66
+NAUKRI,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",98
+NAUKRI,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+NAUKRI,CON,C03,Profit growth has been weak during the last five years.,70
+NAUKRI,CON,C04,Return on Capital Employed is below the desired level.,73
+NAUKRI,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+NAUKRI,CON,C11,Borrowings have increased consistently over the last three years.,87
+NESTLEIND,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",100
+NESTLEIND,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+NESTLEIND,PRO,P08,Earnings per share have shown strong long-term growth.,61
+NESTLEIND,PRO,P09,Company is generating positive free cash flow.,100
+NESTLEIND,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+NESTLEIND,CON,C11,Borrowings have increased consistently over the last three years.,87
+NHPC,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+NHPC,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",62
+NHPC,PRO,P09,Company is generating positive free cash flow.,100
+NHPC,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+NHPC,CON,C02,Revenue growth has remained weak over the last five years.,67
+NHPC,CON,C04,Return on Capital Employed is below the desired level.,65
+NHPC,CON,C09,Revenue has declined compared to the previous year.,84
+NHPC,CON,C11,Borrowings have increased consistently over the last three years.,87
+NTPC,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",68
+NTPC,PRO,P07,Company offers an attractive dividend yield.,60
+NTPC,PRO,P09,Company is generating positive free cash flow.,100
+NTPC,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+NTPC,CON,C11,Borrowings have increased consistently over the last three years.,87
+ONGC,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",63
+ONGC,PRO,P09,Company is generating positive free cash flow.,100
+ONGC,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+ONGC,CON,C09,Revenue has declined compared to the previous year.,84
+ONGC,CON,C11,Borrowings have increased consistently over the last three years.,87
+PFC,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",83
+PFC,CON,C01,High debt-to-equity ratio increases financial risk.,73
+PFC,CON,C04,Return on Capital Employed is below the desired level.,60
+PFC,CON,C05,Low interest coverage indicates difficulty in servicing debt.,62
+PFC,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+PFC,CON,C11,Borrowings have increased consistently over the last three years.,87
+PIDILITIND,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",66
+PIDILITIND,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+PIDILITIND,PRO,P09,Company is generating positive free cash flow.,100
+PIDILITIND,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+PIDILITIND,PRO,P12,"Assets are increasing while borrowings are declining, indicating improving financial strength.",92
+PIDILITIND,CON,C00,Further improvement in financial performance is possible.,60
+PNB,PRO,P03,Revenue has grown consistently over the last five years.,62
+PNB,PRO,P07,Company offers an attractive dividend yield.,64
+PNB,CON,C01,High debt-to-equity ratio increases financial risk.,63
+PNB,CON,C04,Return on Capital Employed is below the desired level.,77
+PNB,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+PNB,CON,C11,Borrowings have increased consistently over the last three years.,87
+POWERGRID,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+POWERGRID,PRO,P09,Company is generating positive free cash flow.,100
+POWERGRID,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+POWERGRID,CON,C00,Further improvement in financial performance is possible.,60
+RECLTD,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",64
+RECLTD,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",100
+RECLTD,PRO,P08,Earnings per share have shown strong long-term growth.,69
+RECLTD,CON,C01,High debt-to-equity ratio increases financial risk.,69
+RECLTD,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+RECLTD,CON,C11,Borrowings have increased consistently over the last three years.,87
+RELIANCE,PRO,P09,Company is generating positive free cash flow.,100
+RELIANCE,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+RELIANCE,CON,C04,Return on Capital Employed is below the desired level.,61
+SBILIFE,PRO,P02,"Company is virtually debt free, reducing financial risk.",95
+SBILIFE,PRO,P03,Revenue has grown consistently over the last five years.,78
+SBILIFE,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+SBILIFE,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+SBILIFE,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+SBIN,PRO,P00,Company maintains a stable financial profile.,60
+SBIN,CON,C00,Further improvement in financial performance is possible.,60
+SHREECEM,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",80
+SHREECEM,PRO,P09,Company is generating positive free cash flow.,100
+SHREECEM,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+SHREECEM,CON,C09,Revenue has declined compared to the previous year.,84
+SHREECEM,CON,C10,Earnings per share have declined continuously for three years.,90
+SHRIRAMFIN,PRO,P03,Revenue has grown consistently over the last five years.,67
+SHRIRAMFIN,PRO,P04,Profit after tax has delivered strong long-term growth.,67
+SHRIRAMFIN,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",68
+SHRIRAMFIN,CON,C01,High debt-to-equity ratio increases financial risk.,64
+SHRIRAMFIN,CON,C05,Low interest coverage indicates difficulty in servicing debt.,62
+SHRIRAMFIN,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+SHRIRAMFIN,CON,C11,Borrowings have increased consistently over the last three years.,87
+SIEMENS,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+SIEMENS,PRO,P08,Earnings per share have shown strong long-term growth.,69
+SIEMENS,PRO,P09,Company is generating positive free cash flow.,100
+SIEMENS,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+SIEMENS,CON,C00,Further improvement in financial performance is possible.,60
+SUNPHARMA,PRO,P04,Profit after tax has delivered strong long-term growth.,69
+SUNPHARMA,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",64
+SUNPHARMA,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+SUNPHARMA,PRO,P08,Earnings per share have shown strong long-term growth.,89
+SUNPHARMA,PRO,P09,Company is generating positive free cash flow.,100
+SUNPHARMA,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+SUNPHARMA,PRO,P12,"Assets are increasing while borrowings are declining, indicating improving financial strength.",92
+SUNPHARMA,CON,C00,Further improvement in financial performance is possible.,60
+TATACONSUM,PRO,P03,Revenue has grown consistently over the last five years.,62
+TATACONSUM,PRO,P04,Profit after tax has delivered strong long-term growth.,63
+TATACONSUM,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",91
+TATACONSUM,PRO,P09,Company is generating positive free cash flow.,100
+TATACONSUM,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+TATACONSUM,CON,C00,Further improvement in financial performance is possible.,60
+TATAMOTORS,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",100
+TATAMOTORS,PRO,P09,Company is generating positive free cash flow.,100
+TATAMOTORS,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+TATAMOTORS,PRO,P12,"Assets are increasing while borrowings are declining, indicating improving financial strength.",92
+TATAMOTORS,CON,C00,Further improvement in financial performance is possible.,60
+TATAPOWER,PRO,P03,Revenue has grown consistently over the last five years.,61
+TATAPOWER,PRO,P09,Company is generating positive free cash flow.,100
+TATAPOWER,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+TATAPOWER,CON,C11,Borrowings have increased consistently over the last three years.,87
+TATASTEEL,PRO,P09,Company is generating positive free cash flow.,100
+TATASTEEL,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+TATASTEEL,CON,C04,Return on Capital Employed is below the desired level.,66
+TATASTEEL,CON,C07,Company reported a net loss in the latest financial year.,95
+TATASTEEL,CON,C08,Operating margin has declined consistently over the last three years.,88
+TATASTEEL,CON,C09,Revenue has declined compared to the previous year.,84
+TATASTEEL,CON,C10,Earnings per share have declined continuously for three years.,90
+TATASTEEL,CON,C11,Borrowings have increased consistently over the last three years.,87
+TCS,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",63
+TCS,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+TCS,PRO,P09,Company is generating positive free cash flow.,100
+TCS,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+TCS,CON,C11,Borrowings have increased consistently over the last three years.,87
+TECHM,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",68
+TECHM,PRO,P09,Company is generating positive free cash flow.,100
+TECHM,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+TECHM,CON,C03,Profit growth has been weak during the last five years.,92
+TECHM,CON,C08,Operating margin has declined consistently over the last three years.,88
+TECHM,CON,C09,Revenue has declined compared to the previous year.,84
+TECHM,CON,C10,Earnings per share have declined continuously for three years.,90
+TECHM,CON,C12,"Dividend payout exceeds earnings, which may not be sustainable.",100
+TITAN,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",86
+TITAN,PRO,P03,Revenue has grown consistently over the last five years.,72
+TITAN,PRO,P04,Profit after tax has delivered strong long-term growth.,61
+TITAN,PRO,P08,Earnings per share have shown strong long-term growth.,69
+TITAN,PRO,P09,Company is generating positive free cash flow.,100
+TITAN,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+TITAN,CON,C11,Borrowings have increased consistently over the last three years.,87
+TORNTPHARM,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",68
+TORNTPHARM,PRO,P04,Profit after tax has delivered strong long-term growth.,81
+TORNTPHARM,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",73
+TORNTPHARM,PRO,P08,Earnings per share have shown strong long-term growth.,91
+TORNTPHARM,PRO,P09,Company is generating positive free cash flow.,100
+TORNTPHARM,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+TORNTPHARM,CON,C00,Further improvement in financial performance is possible.,60
+TRENT,PRO,P01,"ROE exceeds 20%, indicating efficient utilization of shareholders' capital.",74
+TRENT,PRO,P03,Revenue has grown consistently over the last five years.,100
+TRENT,PRO,P04,Profit after tax has delivered strong long-term growth.,100
+TRENT,PRO,P08,Earnings per share have shown strong long-term growth.,100
+TRENT,PRO,P09,Company is generating positive free cash flow.,100
+TRENT,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+TRENT,CON,C00,Further improvement in financial performance is possible.,60
+TVSMOTOR,PRO,P08,Earnings per share have shown strong long-term growth.,68
+TVSMOTOR,CON,C01,High debt-to-equity ratio increases financial risk.,64
+TVSMOTOR,CON,C06,Negative free cash flow may indicate cash flow stress.,100
+ULTRACEMCO,PRO,P04,Profit after tax has delivered strong long-term growth.,68
+ULTRACEMCO,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",68
+ULTRACEMCO,PRO,P08,Earnings per share have shown strong long-term growth.,75
+ULTRACEMCO,PRO,P09,Company is generating positive free cash flow.,100
+ULTRACEMCO,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+ULTRACEMCO,CON,C11,Borrowings have increased consistently over the last three years.,87
+UNIONBANK,PRO,P03,Revenue has grown consistently over the last five years.,78
+UNIONBANK,PRO,P09,Company is generating positive free cash flow.,100
+UNIONBANK,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+UNIONBANK,CON,C01,High debt-to-equity ratio increases financial risk.,82
+UNIONBANK,CON,C05,Low interest coverage indicates difficulty in servicing debt.,62
+UNIONBANK,CON,C11,Borrowings have increased consistently over the last three years.,87
+UNITDSPR,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",98
+UNITDSPR,PRO,P09,Company is generating positive free cash flow.,100
+UNITDSPR,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+UNITDSPR,CON,C02,Revenue growth has remained weak over the last five years.,62
+UNITDSPR,CON,C11,Borrowings have increased consistently over the last three years.,87
+VEDL,PRO,P09,Company is generating positive free cash flow.,100
+VEDL,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+VEDL,CON,C01,High debt-to-equity ratio increases financial risk.,62
+VEDL,CON,C03,Profit growth has been weak during the last five years.,80
+VEDL,CON,C09,Revenue has declined compared to the previous year.,84
+VEDL,CON,C10,Earnings per share have declined continuously for three years.,90
+VEDL,CON,C12,"Dividend payout exceeds earnings, which may not be sustainable.",100
+WIPRO,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",71
+WIPRO,PRO,P09,Company is generating positive free cash flow.,100
+WIPRO,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+WIPRO,CON,C03,Profit growth has been weak during the last five years.,61
+WIPRO,CON,C09,Revenue has declined compared to the previous year.,84
+ZOMATO,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",65
+ZOMATO,PRO,P09,Company is generating positive free cash flow.,100
+ZOMATO,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+ZOMATO,CON,C11,Borrowings have increased consistently over the last three years.,87
+ZYDUSLIFE,PRO,P05,"Operating profit margin is healthy, indicating operational efficiency.",65
+ZYDUSLIFE,PRO,P06,"Interest coverage is very strong, indicating low debt servicing risk.",100
+ZYDUSLIFE,PRO,P08,Earnings per share have shown strong long-term growth.,62
+ZYDUSLIFE,PRO,P09,Company is generating positive free cash flow.,100
+ZYDUSLIFE,PRO,P11,"Operating cash flow remains positive, supporting business operations.",86
+ZYDUSLIFE,PRO,P12,"Assets are increasing while borrowings are declining, indicating improving financial strength.",92
