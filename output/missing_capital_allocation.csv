@@ -1,0 +1,2 @@
+company_id,sector,cfo_quality_score,cfo_quality_label,capex_intensity_pct,capex_label,fcf_cagr_5yr,fcf_conversion_pct,distress_flag,deleveraging_flag,capital_allocation
+SBIN,Financials,1.05,High Quality,0.79,Asset Light,-9.42,26.11,NO,NO,
