@@ -6,11 +6,11 @@ Version: 1.0
 
 Prepared By:
 
-**Chitranjan Sahu**
+**Skand Kumar Mishra**
 
-M.Tech (Computer Science & Technology)
+M.Tech – Information Technology
 
-IIEST SHIBPUR
+IIEST Shibpur
 ---
 
 ### Project Overview

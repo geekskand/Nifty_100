@@ -572,7 +572,7 @@ st.caption(
     "Powered by Streamlit • SQLite • Plotly"
 )
 st.caption(
-    "📊 Nifty100 Financial Intelligence Dashboard | " "Developed by Chitranjan Sahu | "
+    "📊 Nifty100 Financial Intelligence Dashboard | " "Developed by Skand Kumar Mishra | "
 )
 
 conn.close()

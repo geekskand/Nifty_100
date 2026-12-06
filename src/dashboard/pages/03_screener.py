@@ -344,5 +344,5 @@ else:
 
 st.caption("NIFTY100 Financial Intelligence Dashboard | Stock Screener")
 st.caption(
-    "📊 Nifty100 Financial Intelligence Dashboard | " "Developed by Chitranjan Sahu | "
+    "📊 Nifty100 Financial Intelligence Dashboard | " "Developed by Skand Kumar Mishra | "
 )

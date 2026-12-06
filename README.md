@@ -314,9 +314,9 @@ Status: ✅ PASS
 
 # 👨‍💻 Author
 
-**Chitranjan Sahu**
+**Skand Kumar Mishra**
 
-M.Tech (Computer Science & Technology)
+M.Tech – Information Technology
 
 Indian Institute of Engineering Science and Technology (IIEST), Shibpur
 
